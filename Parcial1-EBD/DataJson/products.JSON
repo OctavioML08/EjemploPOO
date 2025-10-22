@@ -1,0 +1,302 @@
+[
+  {
+    "Name": "Laptop Gaming",
+    "Id": 45823,
+    "Price": 1299.99,
+    "Stock": 8
+  },
+  {
+    "Name": "Mouse Inalámbrico",
+    "Id": 78234,
+    "Price": 29.99,
+    "Stock": 45
+  },
+  {
+    "Name": "Teclado Mecánico",
+    "Id": 23456,
+    "Price": 89.99,
+    "Stock": 23
+  },
+  {
+    "Name": "Monitor 27 pulgadas",
+    "Id": 91234,
+    "Price": 349.99,
+    "Stock": 12
+  },
+  {
+    "Name": "Auriculares Bluetooth",
+    "Id": 56789,
+    "Price": 79.99,
+    "Stock": 34
+  },
+  {
+    "Name": "Webcam HD",
+    "Id": 34567,
+    "Price": 59.99,
+    "Stock": 19
+  },
+  {
+    "Name": "SSD 1TB",
+    "Id": 67890,
+    "Price": 119.99,
+    "Stock": 28
+  },
+  {
+    "Name": "RAM 16GB",
+    "Id": 12345,
+    "Price": 69.99,
+    "Stock": 41
+  },
+  {
+    "Name": "Tarjeta Gráfica RTX",
+    "Id": 89012,
+    "Price": 599.99,
+    "Stock": 5
+  },
+  {
+    "Name": "Procesador Intel i7",
+    "Id": 45678,
+    "Price": 399.99,
+    "Stock": 15
+  },
+  {
+    "Name": "Tablet 10 pulgadas",
+    "Id": 23890,
+    "Price": 249.99,
+    "Stock": 22
+  },
+  {
+    "Name": "Smartphone 5G",
+    "Id": 78901,
+    "Price": 699.99,
+    "Stock": 18
+  },
+  {
+    "Name": "Smartwatch",
+    "Id": 56234,
+    "Price": 199.99,
+    "Stock": 31
+  },
+  {
+    "Name": "Cargador Inalámbrico",
+    "Id": 34789,
+    "Price": 24.99,
+    "Stock": 56
+  },
+  {
+    "Name": "Cable HDMI 2m",
+    "Id": 91567,
+    "Price": 14.99,
+    "Stock": 78
+  },
+  {
+    "Name": "Hub USB-C",
+    "Id": 67123,
+    "Price": 39.99,
+    "Stock": 42
+  },
+  {
+    "Name": "Micrófono USB",
+    "Id": 45129,
+    "Price": 89.99,
+    "Stock": 16
+  },
+  {
+    "Name": "Bocinas Bluetooth",
+    "Id": 23678,
+    "Price": 49.99,
+    "Stock": 38
+  },
+  {
+    "Name": "Router WiFi 6",
+    "Id": 89456,
+    "Price": 129.99,
+    "Stock": 14
+  },
+  {
+    "Name": "Disco Duro Externo 2TB",
+    "Id": 56901,
+    "Price": 79.99,
+    "Stock": 27
+  },
+  {
+    "Name": "Impresora Multifuncional",
+    "Id": 34012,
+    "Price": 179.99,
+    "Stock": 9
+  },
+  {
+    "Name": "Escáner Portátil",
+    "Id": 78345,
+    "Price": 99.99,
+    "Stock": 11
+  },
+  {
+    "Name": "Cámara Web 4K",
+    "Id": 12789,
+    "Price": 149.99,
+    "Stock": 7
+  },
+  {
+    "Name": "Mouse Pad RGB",
+    "Id": 45234,
+    "Price": 19.99,
+    "Stock": 63
+  },
+  {
+    "Name": "Silla Gamer",
+    "Id": 67456,
+    "Price": 299.99,
+    "Stock": 6
+  },
+  {
+    "Name": "Escritorio Regulable",
+    "Id": 23567,
+    "Price": 449.99,
+    "Stock": 4
+  },
+  {
+    "Name": "Lámpara LED Escritorio",
+    "Id": 89123,
+    "Price": 34.99,
+    "Stock": 29
+  },
+  {
+    "Name": "Soporte para Laptop",
+    "Id": 56345,
+    "Price": 29.99,
+    "Stock": 37
+  },
+  {
+    "Name": "Funda para Laptop 15\"",
+    "Id": 34901,
+    "Price": 24.99,
+    "Stock": 48
+  },
+  {
+    "Name": "Mochila Antirrobo",
+    "Id": 91678,
+    "Price": 59.99,
+    "Stock": 21
+  },
+  {
+    "Name": "Powerbank 20000mAh",
+    "Id": 12456,
+    "Price": 39.99,
+    "Stock": 33
+  },
+  {
+    "Name": "Adaptador USB-C a HDMI",
+    "Id": 78567,
+    "Price": 19.99,
+    "Stock": 52
+  },
+  {
+    "Name": "Protector de Pantalla",
+    "Id": 45890,
+    "Price": 9.99,
+    "Stock": 89
+  },
+  {
+    "Name": "Case para iPhone",
+    "Id": 23234,
+    "Price": 14.99,
+    "Stock": 67
+  },
+  {
+    "Name": "Audífonos Gaming",
+    "Id": 67789,
+    "Price": 119.99,
+    "Stock": 17
+  },
+  {
+    "Name": "Controlador Xbox",
+    "Id": 89890,
+    "Price": 59.99,
+    "Stock": 24
+  },
+  {
+    "Name": "Nintendo Switch",
+    "Id": 56456,
+    "Price": 299.99,
+    "Stock": 10
+  },
+  {
+    "Name": "PlayStation 5",
+    "Id": 72943,
+    "Price": 499.99,
+    "Stock": 3
+  },
+  {
+    "Name": "Juego FIFA 2025",
+    "Id": 12901,
+    "Price": 59.99,
+    "Stock": 35
+  },
+  {
+    "Name": "Membresía Xbox Game Pass",
+    "Id": 78123,
+    "Price": 14.99,
+    "Stock": 100
+  },
+  {
+    "Name": "Tarjeta de Captura",
+    "Id": 45345,
+    "Price": 149.99,
+    "Stock": 8
+  },
+  {
+    "Name": "Ring Light LED",
+    "Id": 53876,
+    "Price": 44.99,
+    "Stock": 26
+  },
+  {
+    "Name": "Trípode para Celular",
+    "Id": 67012,
+    "Price": 24.99,
+    "Stock": 43
+  },
+  {
+    "Name": "Gimbal Estabilizador",
+    "Id": 23789,
+    "Price": 89.99,
+    "Stock": 13
+  },
+  {
+    "Name": "Drone con Cámara",
+    "Id": 56678,
+    "Price": 399.99,
+    "Stock": 6
+  },
+  {
+    "Name": "Consola Retro",
+    "Id": 89567,
+    "Price": 79.99,
+    "Stock": 19
+  },
+  {
+    "Name": "Teclado Inalámbrico",
+    "Id": 34456,
+    "Price": 49.99,
+    "Stock": 32
+  },
+  {
+    "Name": "Mouse Vertical Ergonómico",
+    "Id": 12234,
+    "Price": 34.99,
+    "Stock": 25
+  },
+  {
+    "Name": "Base Refrigerante Laptop",
+    "Id": 78890,
+    "Price": 29.99,
+    "Stock": 36
+  },
+  {
+    "Name": "Organizador de Cables",
+    "Id": 45678,
+    "Price": 12.99,
+    "Stock": 71
+  }
+]
